@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Introdução à programação e robótica | ITT</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Curso presencial e gratuito de programação e robótica do ITT, em Campinas, com início em março de 2027.">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<p class="piloto borda">Versão de teste, em construção. O site oficial é <a href="https://www.institutotadao-itt.org.br">institutotadao-itt.org.br</a>.</p>
+<header class="borda">
+<a href="index.html"><img src="img/itt-horizontal.svg" width="210" height="64" alt="ITT, Instituto Tadao Takahashi: página inicial"></a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Principal">
+<a href="quem-somos.html">Quem somos</a>
+<a href="cursos.html" aria-current="true">Cursos</a>
+<a href="projetos.html">Projetos</a>
+<a href="parcerias.html">Parcerias</a>
+<a href="em-preparacao.html">Transparência</a>
+<a href="#contato">Contato</a>
+<a class="botao" href="index.html#apoie">Apoie</a>
+</nav>
+</header>
+<main>
+<section class="par topo"><div><p class="volta"><a href="cursos.html">Todos os cursos</a></p><h1>Introdução à programação e robótica</h1><p>Dê os primeiros passos na programação e veja suas ideias ganharem movimento com a robótica.</p><a class="botao" href="https://docs.google.com/forms/d/e/1FAIpQLSf6f8XexZlLMHyh9lNV0Hajz_-YFxfFIzNfBHiPO2We1rfI_Q/viewform">Quero me inscrever</a></div><img src="img/turma.jpg" width="1340" height="800" alt="Jovens e uma instrutora observam um pequeno robô em sala de aula" style="object-position:50% 30%"></section>
+<section class="secao borda"><div class="duas"><div><h2>O curso em resumo</h2><dl class="resumo"><div><dt>Formato</dt><dd>Presencial e gratuito</dd></div><div><dt>Duração</dt><dd>16 semanas</dd></div><div><dt>Início</dt><dd>Março de 2027</dd></div><div><dt>Locais</dt><dd>Sede do ITT, em Barão Geraldo, ou Centro de Campinas, perto da Prefeitura</dd></div><div><dt>Inscrição</dt><dd><span class="prazo">Até 21 de fevereiro de 2027</span></dd></div></dl></div><div><h2>Quem pode participar</h2><ul class="itens"><li>Estudantes de escolas públicas de Campinas</li><li>Do 8º ano do ensino fundamental ao 3º ano do ensino médio</li></ul></div></div></section>
+<section class="secao borda cinza"><h2>O que você vai aprender</h2><div class="duas"><div><h3>Programação</h3><ul class="itens"><li>Raciocínio lógico e pensamento computacional</li><li>Programação com blocos, no Scratch e no Microsoft MakeCode</li><li>Criação de projetos próprios</li></ul></div><div><h3>Eletrônica e robótica</h3><ul class="itens"><li>Noções de eletrônica e uso do multímetro</li><li>Cuidados com os componentes e com a placa micro:bit</li><li>Projetos que unem programa e circuito</li></ul></div></div></section>
+</main>
+<footer id="contato">
+<div class="borda grade">
+<div><img src="img/itt-vertical-negativo.svg" width="170" height="131" alt="ITT, Instituto Tadao Takahashi"></div>
+<div><h2>O instituto</h2><ul><li><a href="quem-somos.html">Quem somos</a></li><li><a href="tadao.html">Tadao Takahashi</a></li><li><a href="cursos.html">Cursos</a></li><li><a href="projetos.html">Projetos</a></li><li><a href="parcerias.html">Parcerias</a></li><li><a href="em-preparacao.html">Transparência</a></li></ul></div>
+<div><h2>Redes sociais</h2><ul><li><a href="https://www.instagram.com/institutotadaotakahashi">Instagram</a></li><li><a href="https://www.linkedin.com/company/instituto-tadao-takahashi">LinkedIn</a></li><li><a href="https://www.youtube.com/@institutotadao-ITT">YouTube</a></li></ul></div>
+<div><h2>Contato</h2><p><a href="mailto:contato@institutotadao-itt.org.br">contato@institutotadao-itt.org.br</a></p><p>Campinas, São Paulo</p></div>
+</div>
+<div class="borda legal"><p>Instituto Tadao Takahashi. <span class="junto">CNPJ 48.016.634/0001-69</span>. <a href="em-preparacao.html">Política de privacidade</a></p></div>
+</footer>
+<script>
+{const b=document.getElementById('menu'),n=document.getElementById('nav');
+const abre=v=>{n.classList.toggle('aberto',v);b.setAttribute('aria-expanded',v);b.textContent=v?'Fechar':'Menu'};
+b.addEventListener('click',()=>abre(!n.classList.contains('aberto')));
+n.addEventListener('click',e=>{if(e.target.closest('a'))abre(false)})}
+</script>
+</body>
+</html>

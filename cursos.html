@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Cursos gratuitos de 2027 | ITT</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Cursos gratuitos do ITT em 2027: programação e robótica, impressão 3D e informática com Python.">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<p class="piloto borda">Versão de teste, em construção. O site oficial é <a href="https://www.institutotadao-itt.org.br">institutotadao-itt.org.br</a>.</p>
+<header class="borda">
+<a href="index.html"><img src="img/itt-horizontal.svg" width="210" height="64" alt="ITT, Instituto Tadao Takahashi: página inicial"></a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Principal">
+<a href="quem-somos.html">Quem somos</a>
+<a href="cursos.html" aria-current="page">Cursos</a>
+<a href="projetos.html">Projetos</a>
+<a href="parcerias.html">Parcerias</a>
+<a href="em-preparacao.html">Transparência</a>
+<a href="#contato">Contato</a>
+<a class="botao" href="index.html#apoie">Apoie</a>
+</nav>
+</header>
+<main>
+<section class="borda titulo"><h1>Cursos gratuitos de 2027</h1><p>Para estudantes de escolas públicas, com início em março. Não é preciso ter experiência.</p></section>
+<section class="secao borda"><h2 class="oculto">Os três cursos</h2><div class="tres" style="margin-top:0">
+<article class="curso"><h3>Introdução à programação e robótica</h3><p>Primeiros passos na programação, com robótica na prática.</p><dl><div><dt>Formato</dt><dd>Presencial, em Barão Geraldo ou no Centro de Campinas</dd></div><div><dt>Duração</dt><dd>16 semanas</dd></div><div><dt>Início</dt><dd>Março de 2027</dd></div><div><dt>Para</dt><dd>Do 8º ano ao 3º ano do ensino médio</dd></div><div><dt>Inscrição</dt><dd class="prazo">Até 21 de fevereiro de 2027</dd></div></dl><a class="botao" href="curso-robotica.html">Ver o curso</a></article>
+<article class="curso"><h3>Introdução à modelagem e impressão 3D</h3><p>Do zero ao primeiro projeto, sem precisar de experiência.</p><dl><div><dt>Formato</dt><dd>Presencial, no Centro de Campinas, em fins de tarde</dd></div><div><dt>Duração</dt><dd>16 semanas, 2 horas por semana</dd></div><div><dt>Início</dt><dd>Março de 2027</dd></div><div><dt>Para</dt><dd>Estudantes do ensino médio</dd></div><div><dt>Inscrição</dt><dd class="prazo">Até 21 de fevereiro de 2027</dd></div></dl><a class="botao" href="curso-impressao-3d.html">Ver o curso</a></article>
+<article class="curso fim"><h3>Informática e programação para quem está começando</h3><p>Informática básica, raciocínio lógico e os primeiros programas em Python.</p><dl><div><dt>Formato</dt><dd>Online; é preciso ter acesso a um notebook com internet</dd></div><div><dt>Duração</dt><dd>8 meses, 5 horas por semana</dd></div><div><dt>Início</dt><dd>Março de 2027</dd></div><div><dt>Para</dt><dd>Do 8º ano ao 3º ano do ensino médio</dd></div><div><dt>Inscrição</dt><dd class="prazo">Encerrada em 20 de dezembro de 2026</dd></div></dl><a class="botao" href="curso-python.html">Ver o curso</a></article>
+</div></section>
+<section class="secao borda cinza"><h2>Como participar</h2><ol class="passos"><li><h3>Escolha o curso</h3><p>Veja o conteúdo, o local e para quem é.</p></li><li><h3>Preencha o formulário</h3><p>Tenha em mãos seu RG, o endereço com CEP e o nome da sua escola.</p></li><li><h3>Aguarde o contato do ITT</h3><p>Informe um e-mail e um celular que você consulte com frequência.</p></li></ol></section>
+</main>
+<footer id="contato">
+<div class="borda grade">
+<div><img src="img/itt-vertical-negativo.svg" width="170" height="131" alt="ITT, Instituto Tadao Takahashi"></div>
+<div><h2>O instituto</h2><ul><li><a href="quem-somos.html">Quem somos</a></li><li><a href="tadao.html">Tadao Takahashi</a></li><li><a href="cursos.html">Cursos</a></li><li><a href="projetos.html">Projetos</a></li><li><a href="parcerias.html">Parcerias</a></li><li><a href="em-preparacao.html">Transparência</a></li></ul></div>
+<div><h2>Redes sociais</h2><ul><li><a href="https://www.instagram.com/institutotadaotakahashi">Instagram</a></li><li><a href="https://www.linkedin.com/company/instituto-tadao-takahashi">LinkedIn</a></li><li><a href="https://www.youtube.com/@institutotadao-ITT">YouTube</a></li></ul></div>
+<div><h2>Contato</h2><p><a href="mailto:contato@institutotadao-itt.org.br">contato@institutotadao-itt.org.br</a></p><p>Campinas, São Paulo</p></div>
+</div>
+<div class="borda legal"><p>Instituto Tadao Takahashi. <span class="junto">CNPJ 48.016.634/0001-69</span>. <a href="em-preparacao.html">Política de privacidade</a></p></div>
+</footer>
+<script>
+{const b=document.getElementById('menu'),n=document.getElementById('nav');
+const abre=v=>{n.classList.toggle('aberto',v);b.setAttribute('aria-expanded',v);b.textContent=v?'Fechar':'Menu'};
+b.addEventListener('click',()=>abre(!n.classList.contains('aberto')));
+n.addEventListener('click',e=>{if(e.target.closest('a'))abre(false)})}
+</script>
+</body>
+</html>

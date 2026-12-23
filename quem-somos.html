@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Quem somos | ITT</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Conheça o Instituto Tadao Takahashi: origem, missão, visão, valores e corpo diretivo.">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<p class="piloto borda">Versão de teste, em construção. O site oficial é <a href="https://www.institutotadao-itt.org.br">institutotadao-itt.org.br</a>.</p>
+<header class="borda">
+<a href="index.html"><img src="img/itt-horizontal.svg" width="210" height="64" alt="ITT, Instituto Tadao Takahashi: página inicial"></a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Principal">
+<a href="quem-somos.html" aria-current="page">Quem somos</a>
+<a href="cursos.html">Cursos</a>
+<a href="projetos.html">Projetos</a>
+<a href="parcerias.html">Parcerias</a>
+<a href="em-preparacao.html">Transparência</a>
+<a href="#contato">Contato</a>
+<a class="botao" href="index.html#apoie">Apoie</a>
+</nav>
+</header>
+<main>
+<section class="borda titulo"><h1>Quem somos</h1><p>O ITT reúne voluntários que querem devolver à sociedade parte da experiência e do conhecimento que acumularam.</p></section>
+<section class="par"><img src="img/turma.jpg" width="1340" height="647" alt="Jovens e uma instrutora observam um pequeno robô em sala de aula"><div><h2>Como nascemos</h2><p>O instituto surgiu das conversas dos irmãos Laura e Tadao Takahashi com amigos. Todos partilhavam o desejo de reduzir a desigualdade social no Brasil e a certeza de que a educação transforma a sociedade.</p><p>Tadao idealizou a associação que hoje leva o seu nome.</p><a class="botao" href="tadao.html">Quem foi Tadao</a></div></section><section class="secao borda"><h2>O que nos orienta</h2><div class="fichas n3"><div><h3>Missão</h3><p>Apoiar a criação e o desenvolvimento de programas para educadores que inspirem e formem crianças e jovens, principalmente de famílias em situação de vulnerabilidade social, e os preparem profissionalmente para o futuro.</p></div><div><h3>Visão</h3><p>Ser um veículo de desenvolvimento humano e de transformação social para crianças e jovens, com uma rede de educadores, agentes sociais e especialistas de diversas áreas.</p></div><div><h3>Valores</h3><p>Respeito às culturas, à diversidade e às ideologias. Compromisso com a atuação. Transparência.</p></div></div></section>
+<section class="secao borda cinza"><h2>Objetivos</h2><div class="duas"><div><p>Promovemos os direitos sociais e a cidadania por meio da educação e da assistência social a crianças e jovens.</p><p>Nossa atenção especial é para quem vive em situação de vulnerabilidade ou risco social. Trabalhamos também com educadores, gestores, pesquisadores, universidades e outras instituições de ensino, públicas e privadas.</p></div><div><ul class="itens"><li><strong>Educação.</strong> Planejar, executar e acompanhar ações educacionais, culturais, científicas, esportivas e de assistência social.</li><li><strong>Tecnologia.</strong> Apoiar o ensino e a pesquisa aplicada, para que os jovens entendam e programem os dispositivos digitais do seu tempo.</li><li><strong>Memória.</strong> Preservar a história da criação da Internet no Brasil e a contribuição de Tadao Takahashi e de outros pioneiros.</li></ul></div></div></section>
+<section class="secao borda"><h2>Metas imediatas</h2><ul class="itens"><li>Apoiar gestores de educação e a formação de professores do ensino fundamental, médio e profissionalizante, nas redes pública e privada.</li><li>Apoiar projetos que desenvolvam habilidades em tecnologia e ajudem a resolver problemas.</li><li>Apoiar projetos de pensamento computacional, com ensino integrado de ciências, tecnologia, engenharia, artes e matemática e com recursos de jogos.</li></ul></section>
+<section class="secao borda cinza"><h2>Corpo diretivo 2026–2027</h2><div class="fichas n4"><div><h3>Neil Canettieri</h3><p>Diretor-presidente</p></div><div><h3>Ubirajara Costa</h3><p>Primeiro diretor assistente</p></div><div><h3>Carlos H. Aranha</h3><p>Segundo diretor assistente</p></div><div><h3>Selma Shimura da Nóbrega</h3><p>Diretora suplente</p></div></div></section>
+</main>
+<footer id="contato">
+<div class="borda grade">
+<div><img src="img/itt-vertical-negativo.svg" width="170" height="131" alt="ITT, Instituto Tadao Takahashi"></div>
+<div><h2>O instituto</h2><ul><li><a href="quem-somos.html">Quem somos</a></li><li><a href="tadao.html">Tadao Takahashi</a></li><li><a href="cursos.html">Cursos</a></li><li><a href="projetos.html">Projetos</a></li><li><a href="parcerias.html">Parcerias</a></li><li><a href="em-preparacao.html">Transparência</a></li></ul></div>
+<div><h2>Redes sociais</h2><ul><li><a href="https://www.instagram.com/institutotadaotakahashi">Instagram</a></li><li><a href="https://www.linkedin.com/company/instituto-tadao-takahashi">LinkedIn</a></li><li><a href="https://www.youtube.com/@institutotadao-ITT">YouTube</a></li></ul></div>
+<div><h2>Contato</h2><p><a href="mailto:contato@institutotadao-itt.org.br">contato@institutotadao-itt.org.br</a></p><p>Campinas, São Paulo</p></div>
+</div>
+<div class="borda legal"><p>Instituto Tadao Takahashi. <span class="junto">CNPJ 48.016.634/0001-69</span>. <a href="em-preparacao.html">Política de privacidade</a></p></div>
+</footer>
+<script>
+{const b=document.getElementById('menu'),n=document.getElementById('nav');
+const abre=v=>{n.classList.toggle('aberto',v);b.setAttribute('aria-expanded',v);b.textContent=v?'Fechar':'Menu'};
+b.addEventListener('click',()=>abre(!n.classList.contains('aberto')));
+n.addEventListener('click',e=>{if(e.target.closest('a'))abre(false)})}
+</script>
+</body>
+</html>
