@@ -1,0 +1,8 @@
+[build]
+  publish = "."
+
+# Piloto: impede a indexação por buscadores. Remover quando o site for oficial.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"

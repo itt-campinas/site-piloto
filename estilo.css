@@ -1,0 +1,93 @@
+/* Identidade do ITT: Figma de junho de 2026 e Manual de Marca de janeiro de 2026 */
+@font-face{font-family:Inter;src:url(fontes/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:light;--vermelho:#b5191e;--escuro:#810106;--claro:#ff4042;--tinta:#1c1c1c;--cinza:#595959;--fundo:#f7f7f7}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:#fff;color:var(--cinza);font:400 1.0625rem/1.6 Inter,Arial,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid #000;outline-offset:3px}
+h1,h2,h3,p,dl,dd,ul{margin:0}
+h2{color:var(--vermelho);font-size:clamp(1.9rem,3.3vw,2.6rem);font-weight:900;line-height:1.1;letter-spacing:-.02em;text-wrap:balance}
+h2 small{display:block;margin-bottom:.35em;color:var(--cinza);font-size:clamp(.95rem,1.4vw,1.1rem);font-weight:600;letter-spacing:.16em;text-transform:uppercase}
+h3{color:var(--tinta);font-size:1.25rem;font-weight:800;line-height:1.25}
+.borda{padding-inline:max(5vw,20px,calc((100vw - 1240px)/2))}
+.oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.botao{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 30px;border-radius:99px;background:var(--vermelho);color:#fff;font-weight:900;font-size:.95rem;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;text-align:center}
+.botao:hover{background:var(--escuro)}
+.piloto{background:#000;color:#fff;font-size:.875rem;padding-block:8px;text-align:center}
+
+header{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-block:18px}
+header img{width:210px;height:auto}
+nav{display:flex;align-items:center;gap:clamp(14px,2vw,32px)}
+nav a:not(.botao){color:#000;font-size:.82rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;padding-block:12px;border-bottom:2px solid transparent}
+nav a:not(.botao):hover{border-color:var(--vermelho)}
+nav .botao{min-height:44px;padding-inline:26px;font-size:.85rem}
+#menu{display:none}
+
+.capa{width:100%;height:clamp(240px,40vw,640px);object-fit:cover;object-position:50% 30%}
+.apoio{background:var(--vermelho);color:#fff}
+.apoio h2{color:#fff;font-size:clamp(1rem,1.7vw,1.35rem);letter-spacing:.12em;text-transform:uppercase;text-align:center;padding:16px 20px}
+.apoio div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.apoio p{display:grid;place-items:center;padding:clamp(18px,2.6vw,38px) clamp(12px,2.4vw,36px);background:var(--claro)}
+.apoio p:last-child{background:var(--escuro)}
+.apoio a{display:grid;place-items:center;width:100%;min-height:76px;padding:10px 16px;border:2px solid #fff;border-radius:99px;color:#fff;font-size:clamp(1.1875rem,1.55vw,1.4rem);font-weight:900;line-height:1.2;text-align:center;text-decoration:none}
+.apoio a:hover{background:#fff;color:var(--escuro)}
+
+.par{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch}
+.par>img{width:100%;height:100%;min-height:320px;object-fit:cover}
+.par>div{display:grid;align-content:center;justify-items:start;gap:18px;padding:clamp(40px,6vw,88px) clamp(20px,4vw,56px);font-size:clamp(1.0625rem,1.45vw,1.3rem)}
+.par>div>*{max-width:30em}
+.par>div:first-child{padding-left:max(5vw,20px,calc((100vw - 1240px)/2))}
+.par strong{color:var(--tinta)}
+
+.secao{padding-block:clamp(48px,6vw,88px)}
+.cinza{background:var(--fundo)}
+.tres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3.4vw,52px);margin-top:36px}
+.curso{display:grid;grid-template-rows:auto auto 1fr auto;gap:14px;border-top:4px solid var(--vermelho);padding-top:20px}
+.curso dl{display:grid;gap:8px;align-content:start}
+.curso dl div{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:10px}
+.curso dt{color:var(--tinta);font-weight:700}
+.prazo{color:var(--vermelho);font-weight:800}
+.fim .prazo{color:var(--cinza)}
+.curso>a{justify-self:start}
+.numeros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:32px}
+.numeros p{padding:22px 20px;border:2px dashed #a0a0a0}
+.numeros b{display:block;color:var(--tinta);font-size:1.15rem;line-height:1.3}
+.nota{margin-top:18px;font-size:.95rem}
+.noticia{display:grid;gap:8px;align-content:start}
+.noticia time{font-size:.95rem}
+.noticia a{text-decoration-color:var(--vermelho);text-underline-offset:4px}
+
+.tadao{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);align-items:center;gap:clamp(24px,6vw,96px);font-size:clamp(1.1rem,1.7vw,1.45rem)}
+.tadao img{width:100%;height:auto;mix-blend-mode:multiply}
+.tadao p{max-width:32em}
+.tadao p+p{margin-top:18px}
+.frase{background:var(--escuro);color:#fff;text-align:center;font-size:clamp(1.15rem,2.1vw,1.7rem);line-height:1.4;padding-block:36px;text-wrap:balance}
+footer{background:#000;color:#fff}
+footer .grade{display:grid;grid-template-columns:1.1fr 1fr 1fr 1.3fr;gap:36px;padding-block:52px}
+footer h2{color:#fff;font-size:1rem;letter-spacing:0;margin-bottom:10px}
+footer ul{list-style:none;padding:0}
+footer li a{display:inline-block;padding-block:6px;text-underline-offset:4px}
+footer img{width:170px}
+.junto{white-space:nowrap}
+footer .legal{border-top:1px solid #444;padding-block:18px;font-size:.9rem}
+
+@media(max-width:1080px){
+ header{flex-wrap:wrap}
+ #menu{display:inline-flex;align-items:center;min-height:44px;padding:8px 20px;border:2px solid #000;border-radius:99px;background:#fff;color:#000;font:700 1rem Inter,Arial,sans-serif;cursor:pointer}
+ nav{display:none;flex-basis:100%;flex-direction:column;align-items:stretch;gap:0}
+ nav.aberto{display:flex}
+ nav a:not(.botao){font-size:1rem;border-bottom:1px solid #ddd;padding-block:14px}
+ nav .botao{margin-top:16px}
+}
+@media(max-width:820px){
+ .apoio div,.par,.tres,.tadao{grid-template-columns:minmax(0,1fr)}
+ .apoio p{padding-block:12px}.apoio p:first-child{padding-top:22px}.apoio p:nth-child(2){padding-bottom:22px}.apoio p:last-child{padding-block:22px}
+ .par>img{order:-1;height:auto;aspect-ratio:3/2;min-height:0}
+ .par>div,.par>div:first-child{padding-inline:max(5vw,20px)}
+ .numeros,footer .grade{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .tadao img{max-width:240px}
+}
+@media(max-width:480px){.numeros,footer .grade{grid-template-columns:minmax(0,1fr)}header img{width:170px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
