@@ -6,3 +6,79 @@
   for = "/*"
   [headers.values]
     X-Robots-Tag = "noindex, nofollow"
+
+# Formulários do Google: trocar aqui quando sair a versão definitiva.
+[[redirects]]
+  from = "/inscricao"
+  to = "https://docs.google.com/forms/d/e/1FAIpQLSdxiNmZrKxMVOoQlzkq_neznEj-VK9i9_-iVeqO4ZjkUQiyRA/viewform"
+  status = 302
+
+[[redirects]]
+  from = "/formulario-inscricao"
+  to = "https://docs.google.com/forms/d/e/1FAIpQLSdxiNmZrKxMVOoQlzkq_neznEj-VK9i9_-iVeqO4ZjkUQiyRA/viewform"
+  status = 302
+
+[[redirects]]
+  from = "/formulario-inscricao.html"
+  to = "https://docs.google.com/forms/d/e/1FAIpQLSdxiNmZrKxMVOoQlzkq_neznEj-VK9i9_-iVeqO4ZjkUQiyRA/viewform"
+  status = 302
+
+[[redirects]]
+  from = "/quero-ser-voluntario"
+  to = "https://docs.google.com/forms/d/e/1FAIpQLSddMog-vvNsRriEjFwo_o5AgTEs69Lp9iYvwKUbKlUJzxzc1Q/viewform"
+  status = 302
+
+[[redirects]]
+  from = "/formulario-voluntario"
+  to = "https://docs.google.com/forms/d/e/1FAIpQLSddMog-vvNsRriEjFwo_o5AgTEs69Lp9iYvwKUbKlUJzxzc1Q/viewform"
+  status = 302
+
+[[redirects]]
+  from = "/formulario-voluntario.html"
+  to = "https://docs.google.com/forms/d/e/1FAIpQLSddMog-vvNsRriEjFwo_o5AgTEs69Lp9iYvwKUbKlUJzxzc1Q/viewform"
+  status = 302
+
+[[redirects]]
+  from = "/quero-ser-padrinho"
+  to = "https://docs.google.com/forms/d/e/1FAIpQLScQlwYax3wwnynDAri1Gs7BCJvw8w1HV-rakbzXIiUqLELSRg/viewform"
+  status = 302
+
+[[redirects]]
+  from = "/formulario-padrinho"
+  to = "https://docs.google.com/forms/d/e/1FAIpQLScQlwYax3wwnynDAri1Gs7BCJvw8w1HV-rakbzXIiUqLELSRg/viewform"
+  status = 302
+
+[[redirects]]
+  from = "/formulario-padrinho.html"
+  to = "https://docs.google.com/forms/d/e/1FAIpQLScQlwYax3wwnynDAri1Gs7BCJvw8w1HV-rakbzXIiUqLELSRg/viewform"
+  status = 302
+
+[[redirects]]
+  from = "/quero-ser-parceiro"
+  to = "https://docs.google.com/forms/d/e/1FAIpQLSeNS_2-xLY-QlviJjD-_k2Ht1GFTKKpNKbtNKozFiHNCw8NiA/viewform"
+  status = 302
+
+[[redirects]]
+  from = "/formulario-parceiro"
+  to = "https://docs.google.com/forms/d/e/1FAIpQLSeNS_2-xLY-QlviJjD-_k2Ht1GFTKKpNKbtNKozFiHNCw8NiA/viewform"
+  status = 302
+
+[[redirects]]
+  from = "/formulario-parceiro.html"
+  to = "https://docs.google.com/forms/d/e/1FAIpQLSeNS_2-xLY-QlviJjD-_k2Ht1GFTKKpNKbtNKozFiHNCw8NiA/viewform"
+  status = 302
+
+[[redirects]]
+  from = "/fale-com-o-itt"
+  to = "https://docs.google.com/forms/d/e/1FAIpQLSejf0hRLfickeKBTQS5-o4-8kVg8CV1EwgeGT01h1a6layHvw/viewform"
+  status = 302
+
+[[redirects]]
+  from = "/formulario-contato"
+  to = "https://docs.google.com/forms/d/e/1FAIpQLSejf0hRLfickeKBTQS5-o4-8kVg8CV1EwgeGT01h1a6layHvw/viewform"
+  status = 302
+
+[[redirects]]
+  from = "/formulario-contato.html"
+  to = "https://docs.google.com/forms/d/e/1FAIpQLSejf0hRLfickeKBTQS5-o4-8kVg8CV1EwgeGT01h1a6layHvw/viewform"
+  status = 302
