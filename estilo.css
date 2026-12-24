@@ -146,3 +146,6 @@ footer a{overflow-wrap:anywhere}
 .intro+.resumo{margin-top:22px}
 @media(min-width:1241px){nav a{white-space:nowrap}}
 @media(min-width:1241px) and (max-width:1440px){nav{gap:18px}nav a{letter-spacing:.04em}}
+.carta{margin-top:22px;max-width:40em;border-left:4px solid var(--vermelho);padding-left:clamp(18px,3vw,32px)}
+.carta p+p{margin-top:16px}
+.carta .assina{margin-top:24px}
