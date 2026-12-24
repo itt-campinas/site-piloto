@@ -11,7 +11,7 @@ Versão de teste, em construção. A Netlify publica automaticamente cada altera
 - `netlify.toml`: endereços curtos que abrem os seis formulários do Google (`/inscricao`, `/quero-ser-voluntario`, `/quero-ser-padrinho`, `/quero-ser-parceiro`, `/quero-receber-noticias`, `/fale-com-o-itt`). Para trocar um formulário, basta mudar o endereço ali
 - `privacidade.html`: política de privacidade, versão preliminar
 - `cursos.html` e `curso-*.html`: cursos de 2027
-- `em-preparacao.html`: página provisória, hoje sem nenhum link
+- `estatuto-itt.pdf`: estatuto social, com assinaturas e rubricas cobertas
 - `estilo.css`: cores, fonte e disposição
 - `img/` e `fontes/`: imagens, logotipos e fonte Inter
 
