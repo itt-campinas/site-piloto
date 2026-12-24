@@ -87,3 +87,14 @@
   from = "/quero-receber-noticias"
   to = "https://docs.google.com/forms/d/e/1FAIpQLSf-HQI5QqLuhVi1OEmko58pOHKWZ8y-31ii9aN287TeljL9xA/viewform"
   status = 302
+
+# Mentores: o primeiro abre o formulário de voluntários com "Educação e mentoria" já marcada.
+[[redirects]]
+  from = "/quero-ser-mentor"
+  to = "https://docs.google.com/forms/d/e/1FAIpQLSddMog-vvNsRriEjFwo_o5AgTEs69Lp9iYvwKUbKlUJzxzc1Q/viewform?usp=pp_url&entry.1265973960=Educa%C3%A7%C3%A3o+e+mentoria"
+  status = 302
+
+[[redirects]]
+  from = "/seja-mentor"
+  to = "/mentores"
+  status = 302

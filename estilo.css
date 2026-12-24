@@ -117,7 +117,7 @@ footer a{overflow-wrap:anywhere}
 @media(max-width:1080px){.n4{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:820px){.duas,.n3,.n4,.parceiros,.passos{grid-template-columns:minmax(0,1fr)}.topo>img{order:0}}
 @media(max-width:480px){.parceiros li{grid-template-columns:104px minmax(0,1fr);gap:16px}.parceiros .logo{height:92px;padding:6px}.linha div,.docs div{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:1080px){
+@media(max-width:1240px){
  header{flex-wrap:wrap}
  #menu{display:inline-flex;align-items:center;min-height:44px;padding:8px 20px;border:2px solid #000;border-radius:99px;background:#fff;color:#000;font:700 1rem Inter,Arial,sans-serif;cursor:pointer}
  nav{display:none;flex-basis:100%;flex-direction:column;align-items:stretch;gap:0}
@@ -143,3 +143,6 @@ footer a{overflow-wrap:anywhere}
 .valores{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0;padding:0;border:0}.valores legend{margin-bottom:10px;padding:0;color:var(--tinta);font-weight:700}
 .valores label{cursor:pointer}.valores input{position:absolute;opacity:0}.valores span{display:grid;place-items:center;min-height:48px;padding:0 20px;border:2px solid var(--vermelho);border-radius:99px;color:var(--vermelho);font-weight:800}
 .valores input:checked+span{background:var(--vermelho);color:#fff}.valores input:focus-visible+span{outline:3px solid var(--tinta);outline-offset:3px}.pix fieldset+p{margin-top:18px}
+.intro+.resumo{margin-top:22px}
+@media(min-width:1241px){nav a{white-space:nowrap}}
+@media(min-width:1241px) and (max-width:1440px){nav{gap:18px}nav a{letter-spacing:.04em}}
