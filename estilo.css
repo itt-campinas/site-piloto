@@ -135,3 +135,4 @@ footer a{overflow-wrap:anywhere}
 }
 @media(max-width:480px){.numeros,footer .grade{grid-template-columns:minmax(0,1fr)}header img{width:170px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.abrir{margin-top:22px}
