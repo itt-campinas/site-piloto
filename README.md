@@ -6,7 +6,8 @@ Versão de teste, em construção. A Netlify publica automaticamente cada altera
 - `quem-somos.html`, `tadao.html`, `projetos.html`, `parcerias.html`, `transparencia.html`: páginas institucionais
 - `laboratorio.html`: laboratório de robótica e impressão 3D
 - `voluntariado.html`: como ser voluntário
-- `netlify.toml`: endereços curtos que abrem os cinco formulários do Google (`/inscricao`, `/quero-ser-voluntario`, `/quero-ser-padrinho`, `/quero-ser-parceiro`, `/fale-com-o-itt`). Para trocar um formulário, basta mudar o endereço ali
+- `doar.html` e `img/pix-itt.svg`: doação por Pix; a chave é o CNPJ do ITT, publicada também no site oficial
+- `netlify.toml`: endereços curtos que abrem os seis formulários do Google (`/inscricao`, `/quero-ser-voluntario`, `/quero-ser-padrinho`, `/quero-ser-parceiro`, `/quero-receber-noticias`, `/fale-com-o-itt`). Para trocar um formulário, basta mudar o endereço ali
 - `privacidade.html`: política de privacidade, versão preliminar
 - `cursos.html` e `curso-*.html`: cursos de 2027
 - `em-preparacao.html`: página provisória, hoje sem nenhum link

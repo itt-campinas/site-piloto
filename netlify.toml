@@ -82,3 +82,8 @@
   from = "/formulario-contato.html"
   to = "https://docs.google.com/forms/d/e/1FAIpQLSejf0hRLfickeKBTQS5-o4-8kVg8CV1EwgeGT01h1a6layHvw/viewform"
   status = 302
+
+[[redirects]]
+  from = "/quero-receber-noticias"
+  to = "https://docs.google.com/forms/d/e/1FAIpQLSf-HQI5QqLuhVi1OEmko58pOHKWZ8y-31ii9aN287TeljL9xA/viewform"
+  status = 302

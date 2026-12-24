@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Quero doar | ITT</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Como doar ao Instituto Tadao Takahashi por Pix e receber recibo e notícias.">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<p class="piloto borda">Versão de teste, em construção. O site oficial é <a href="https://www.institutotadao-itt.org.br">institutotadao-itt.org.br</a>.</p>
+<header class="borda">
+<a href="index.html"><img src="img/itt-horizontal.svg" width="210" height="64" alt="ITT, Instituto Tadao Takahashi: página inicial"></a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Principal">
+<a href="quem-somos.html">Quem somos</a>
+<a href="cursos.html">Cursos</a>
+<a href="projetos.html">Projetos</a>
+<a href="parcerias.html">Parcerias</a>
+<a href="transparencia.html">Transparência</a>
+<a href="#contato">Contato</a>
+<a class="botao" href="index.html#apoie">Apoie</a>
+</nav>
+</header>
+<main>
+<section class="borda titulo"><h1>Obrigado por querer ajudar</h1><p>Sua doação, de qualquer valor, ajuda o ITT a levar educação em tecnologia, de graça, a jovens de escolas públicas.</p></section>
+<section class="secao borda cinza"><div class="duas pix"><div><img src="img/pix-itt.svg" width="320" height="320" alt="QR Code para doar ao ITT por Pix"></div><div><h2>Doe por Pix</h2><p>Abra o aplicativo do seu banco, aponte a câmera para o QR Code e escolha o valor.</p><p>Está no celular? Copie a chave e cole no aplicativo.</p><dl class="resumo"><div><dt>Chave Pix (CNPJ)</dt><dd><strong>48.016.634/0001-69</strong></dd></div><div><dt>Favorecido</dt><dd>Instituto Tadao Takahashi</dd></div></dl><button class="botao" type="button" id="copiar" data-chave="48016634000169">Copiar a chave Pix</button><p class="nota" id="copiado" role="status"></p><p class="nota">Antes de confirmar, veja se o nome do instituto aparece na tela do banco.</p></div></div></section>
+<section class="secao borda"><h2>Quer recibo ou notícias?</h2><div class="duas"><div><p>Deixe seu contato, se desejar. O ITT envia o recibo e conta, por e-mail ou WhatsApp, o que a sua ajuda tornou possível.</p><a class="botao" href="/quero-receber-noticias">Quero receber</a></div><div><h3>Prefere outra forma de ajudar?</h3><ul class="itens"><li><a href="projetos.html#lume">Apadrinhar um jovem</a>, com uma bolsa mensal</li><li><a href="voluntariado.html">Ser voluntário</a></li><li><a href="parcerias.html#seja-parceiro">Trazer sua empresa</a></li></ul></div></div></section>
+<section class="secao borda cinza"><h2>Para onde vai a sua doação</h2><p class="intro">Tudo o que o ITT recebe é aplicado no Brasil, nas finalidades do instituto. Ninguém da diretoria ou do quadro de associados recebe lucro.</p><p class="volta" style="margin-top:18px"><a href="transparencia.html">Veja como prestamos contas</a></p></section>
+<script>
+{const b=document.getElementById('copiar'),a=document.getElementById('copiado');
+b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.chave);a.textContent='Chave copiada. Agora é só colar no aplicativo do banco.'}catch{a.textContent='Não foi possível copiar. Digite no aplicativo: '+b.dataset.chave}})}
+</script>
+</main>
+<footer id="contato">
+<div class="borda grade">
+<div><img src="img/itt-vertical-negativo.svg" width="170" height="131" alt="ITT, Instituto Tadao Takahashi"></div>
+<div><h2>O instituto</h2><ul><li><a href="quem-somos.html">Quem somos</a></li><li><a href="tadao.html">Tadao Takahashi</a></li><li><a href="cursos.html">Cursos</a></li><li><a href="projetos.html">Projetos</a></li><li><a href="laboratorio.html">Laboratório</a></li><li><a href="parcerias.html">Parcerias</a></li><li><a href="voluntariado.html">Voluntariado</a></li><li><a href="transparencia.html">Transparência</a></li></ul></div>
+<div><h2>Redes sociais</h2><ul><li><a href="https://www.instagram.com/institutotadaotakahashi">Instagram</a></li><li><a href="https://www.linkedin.com/company/instituto-tadao-takahashi">LinkedIn</a></li><li><a href="https://www.youtube.com/@institutotadao-ITT">YouTube</a></li></ul></div>
+<div><h2>Contato</h2><p><a href="mailto:contato@institutotadao-itt.org.br">contato@institutotadao-itt.org.br</a></p><p><a href="/fale-com-o-itt">Fale com o ITT</a></p><p>Campinas, São Paulo</p></div>
+</div>
+<div class="borda legal"><p>Instituto Tadao Takahashi. <span class="junto">CNPJ 48.016.634/0001-69</span>. <a href="privacidade.html">Política de privacidade</a></p></div>
+</footer>
+<script>
+{const b=document.getElementById('menu'),n=document.getElementById('nav');
+const abre=v=>{n.classList.toggle('aberto',v);b.setAttribute('aria-expanded',v);b.textContent=v?'Fechar':'Menu'};
+b.addEventListener('click',()=>abre(!n.classList.contains('aberto')));
+n.addEventListener('click',e=>{if(e.target.closest('a'))abre(false)})}
+</script>
+</body>
+</html>
