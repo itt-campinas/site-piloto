@@ -4,10 +4,11 @@ Versão de teste, em construção. A Netlify publica automaticamente cada altera
 
 - `index.html`: página inicial
 - `quem-somos.html`, `tadao.html`, `projetos.html`, `parcerias.html`, `transparencia.html`: páginas institucionais
+- `laboratorio.html`: laboratório de robótica e impressão 3D
 - `voluntariado.html`: como ser voluntário
 - `privacidade.html`: política de privacidade, versão preliminar
 - `cursos.html` e `curso-*.html`: cursos de 2027
-- `em-preparacao.html`: destino provisório do que ainda não está pronto (obra do laboratório)
+- `em-preparacao.html`: página provisória, hoje sem nenhum link
 - `estilo.css`: cores, fonte e disposição
 - `img/` e `fontes/`: imagens, logotipos e fonte Inter
 
