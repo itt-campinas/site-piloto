@@ -1,11 +1,13 @@
 # Site piloto
 
-Versão de teste, em construção, com acesso restrito. A Netlify publica automaticamente cada alteração.
+Versão de teste, em construção. A Netlify publica automaticamente cada alteração.
 
 - `index.html`: página inicial
-- `quem-somos.html`, `tadao.html`, `projetos.html`, `parcerias.html`: páginas institucionais
+- `quem-somos.html`, `tadao.html`, `projetos.html`, `parcerias.html`, `transparencia.html`: páginas institucionais
+- `voluntariado.html`: como ser voluntário
+- `privacidade.html`: política de privacidade, versão preliminar
 - `cursos.html` e `curso-*.html`: cursos de 2027
-- `em-preparacao.html`: destino provisório do que ainda não está pronto (voluntariado, transparência, privacidade e obra do laboratório)
+- `em-preparacao.html`: destino provisório do que ainda não está pronto (obra do laboratório)
 - `estilo.css`: cores, fonte e disposição
 - `img/` e `fontes/`: imagens, logotipos e fonte Inter
 
