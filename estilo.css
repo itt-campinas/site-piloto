@@ -140,3 +140,6 @@ footer a{overflow-wrap:anywhere}
 .pix .resumo{margin-top:22px}.pix button{border:0;cursor:pointer;font-family:inherit}.pix .nota{margin-top:14px}
 @media(min-width:821px) and (max-width:1100px){.apoio div{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .pix h2+p{margin-top:16px}
+.valores{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0;padding:0;border:0}.valores legend{margin-bottom:10px;padding:0;color:var(--tinta);font-weight:700}
+.valores label{cursor:pointer}.valores input{position:absolute;opacity:0}.valores span{display:grid;place-items:center;min-height:48px;padding:0 20px;border:2px solid var(--vermelho);border-radius:99px;color:var(--vermelho);font-weight:800}
+.valores input:checked+span{background:var(--vermelho);color:#fff}.valores input:focus-visible+span{outline:3px solid var(--tinta);outline-offset:3px}.pix fieldset+p{margin-top:18px}
