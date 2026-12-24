@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Quero ser padrinho | ITT</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Apoie um jovem do projeto LUME com uma bolsa mensal, atualmente de R$ 240.">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<p class="piloto borda">Versão de teste, em construção. O site oficial é <a href="https://www.institutotadao-itt.org.br">institutotadao-itt.org.br</a>.</p>
+<header class="borda">
+<a href="index.html"><img src="img/itt-horizontal.svg" width="210" height="64" alt="ITT, Instituto Tadao Takahashi: página inicial"></a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Principal">
+<a href="quem-somos.html">Quem somos</a>
+<a href="cursos.html">Cursos</a>
+<a href="projetos.html" aria-current="true">Projetos</a>
+<a href="parcerias.html">Parcerias</a>
+<a href="transparencia.html">Transparência</a>
+<a href="#contato">Contato</a>
+<a class="botao" href="index.html#apoie">Apoie</a>
+</nav>
+</header>
+<main>
+<section class="borda titulo"><p class="volta"><a href="projetos.html">Projetos</a></p><h1>Quero ser padrinho</h1><p>Apoie um jovem do projeto LUME com uma bolsa mensal, atualmente de R$ 240.</p></section>
+<section class="borda"><p class="aviso">Este formulário ainda está sendo preparado. Por enquanto, escreva para <a href="mailto:contato@institutotadao-itt.org.br">contato@institutotadao-itt.org.br</a>.</p></section>
+<section class="secao borda"><h2>O que o formulário vai perguntar</h2><dl class="resumo docs"><div><dt>Nome completo</dt><dd>Obrigatório</dd></div><div><dt>E-mail</dt><dd>Obrigatório</dd></div><div><dt>Celular com WhatsApp</dt><dd>Obrigatório</dd></div><div><dt>Cidade e estado</dt><dd>Obrigatório</dd></div><div><dt>Quantos jovens deseja apadrinhar</dt><dd>Obrigatório. Número, a partir de 1</dd></div><div><dt>Quando gostaria de começar</dt><dd>Obrigatório. Escolha: já, nos próximos três meses, ainda não sei</dd></div><div><dt>Melhor forma de contato</dt><dd>Obrigatório. E-mail, WhatsApp ou ligação</dd></div><div><dt>Dúvidas ou comentários</dt><dd>Opcional. Texto livre</dd></div><div><dt>Como conheceu o ITT</dt><dd>Opcional. Escolha: Instagram, LinkedIn, indicação, escola, busca na internet, outro</dd></div><div><dt>Consentimento</dt><dd>Obrigatório. Autorização para o ITT usar os dados neste contato, com link para a política de privacidade</dd></div></dl></section>
+<section class="secao borda cinza"><h2>O que acontece depois</h2><ol class="passos"><li><h3>Você envia o formulário</h3><p>A confirmação chega ao seu e-mail. Nenhum pagamento é pedido nesta etapa.</p></li><li><h3>O ITT entra em contato</h3><p>Uma pessoa da equipe responde por e-mail ou WhatsApp.</p></li><li><h3>Vocês combinam o apoio</h3><p>A equipe explica como funciona a bolsa e como fazer a doação.</p></li></ol></section>
+<section class="secao borda"><h2>Para quem vai montar o formulário</h2><ul class="itens"><li><strong>Gravar sem perguntar:</strong> tipo de contato, página de origem, data e hora.</li><li><strong>Encaminhar para:</strong> responsável pelo LUME, a definir.</li><li><strong>Definir antes:</strong> forma de pagamento, duração do compromisso e o que o padrinho recebe de informação sobre o jovem, com a privacidade dele protegida.</li><li><strong>Situação do contato:</strong> novo, em conversa, concluído ou sem retorno, com o nome do responsável no ITT.</li><li><strong>Não pedir agora:</strong> CPF, RG ou endereço completo. Esses dados só entram na formalização.</li></ul><p class="nota">Esta parte é um roteiro de trabalho e sai da página quando o formulário ficar pronto.</p></section>
+</main>
+<footer id="contato">
+<div class="borda grade">
+<div><img src="img/itt-vertical-negativo.svg" width="170" height="131" alt="ITT, Instituto Tadao Takahashi"></div>
+<div><h2>O instituto</h2><ul><li><a href="quem-somos.html">Quem somos</a></li><li><a href="tadao.html">Tadao Takahashi</a></li><li><a href="cursos.html">Cursos</a></li><li><a href="projetos.html">Projetos</a></li><li><a href="laboratorio.html">Laboratório</a></li><li><a href="parcerias.html">Parcerias</a></li><li><a href="voluntariado.html">Voluntariado</a></li><li><a href="transparencia.html">Transparência</a></li></ul></div>
+<div><h2>Redes sociais</h2><ul><li><a href="https://www.instagram.com/institutotadaotakahashi">Instagram</a></li><li><a href="https://www.linkedin.com/company/instituto-tadao-takahashi">LinkedIn</a></li><li><a href="https://www.youtube.com/@institutotadao-ITT">YouTube</a></li></ul></div>
+<div><h2>Contato</h2><p><a href="mailto:contato@institutotadao-itt.org.br">contato@institutotadao-itt.org.br</a></p><p><a href="formulario-contato.html">Fale com o ITT</a></p><p>Campinas, São Paulo</p></div>
+</div>
+<div class="borda legal"><p>Instituto Tadao Takahashi. <span class="junto">CNPJ 48.016.634/0001-69</span>. <a href="privacidade.html">Política de privacidade</a></p></div>
+</footer>
+<script>
+{const b=document.getElementById('menu'),n=document.getElementById('nav');
+const abre=v=>{n.classList.toggle('aberto',v);b.setAttribute('aria-expanded',v);b.textContent=v?'Fechar':'Menu'};
+b.addEventListener('click',()=>abre(!n.classList.contains('aberto')));
+n.addEventListener('click',e=>{if(e.target.closest('a'))abre(false)})}
+</script>
+</body>
+</html>
