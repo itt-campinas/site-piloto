@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Como apoiar | ITT</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Quatro formas de apoiar o ITT: doar, ser voluntário ou mentor, apadrinhar um aluno ou trazer sua empresa.">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<p class="piloto borda">Versão de teste, em construção. O site oficial é <a href="https://www.institutotadao-itt.org.br">institutotadao-itt.org.br</a>.</p>
+<header class="borda">
+<a href="index.html"><img src="img/itt-horizontal.svg" width="210" height="64" alt="ITT, Instituto Tadao Takahashi: página inicial"></a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Principal">
+<a href="quem-somos.html">Quem somos</a>
+<a href="cursos.html">Cursos</a>
+<a href="projetos.html">Projetos</a>
+<a href="parcerias.html">Parcerias</a>
+<a href="transparencia.html">Transparência</a>
+<a href="#contato">Contato</a>
+<a class="botao" href="como-apoiar.html" aria-current="page">Como apoiar</a>
+</nav>
+</header>
+<main>
+<section class="borda titulo"><h1>Como apoiar o ITT</h1><p>Os cursos do ITT são gratuitos porque muita gente ajuda. Escolha a forma que combina com você.</p></section>
+<section class="secao borda"><h2 class="oculto">Quatro formas de apoiar</h2><div class="fichas n2" style="margin-top:0">
+<article class="curso"><h3>Seja um doador</h3><p>Doe qualquer valor por Pix, uma vez ou todo mês.</p><a class="botao" href="doar.html">Quero doar</a></article>
+<article class="curso"><h3>Seja voluntário ou mentor</h3><p>Doe tempo e conhecimento: dê aulas, acompanhe um jovem como mentor ou ajude em comunicação, eventos, gestão e finanças. <a href="mentores.html">Veja o papel do mentor</a>.</p><a class="botao" href="voluntariado.html">Quero participar</a></article>
+<article class="curso"><h3>Apadrinhe um aluno</h3><p>Pelo Projeto LUME, uma bolsa mensal ajuda um jovem a continuar estudando.</p><a class="botao" href="projetos.html#lume">Conhecer o LUME</a></article>
+<article class="curso"><h3>Traga sua empresa</h3><p>Sua empresa pode apoiar com patrocínio, equipamentos, conhecimento ou o trabalho voluntário da equipe.</p><a class="botao" href="empresas.html">Ver como apoiar</a></article>
+</div></section>
+<section class="secao borda cinza"><h2>Para onde vai o seu apoio</h2><p class="intro">Tudo o que o ITT recebe é aplicado no Brasil, nas finalidades do instituto. Ninguém da diretoria ou do quadro de associados recebe lucro.</p><p class="volta" style="margin-top:18px"><a href="transparencia.html">Veja como prestamos contas</a></p></section>
+</main>
+<footer id="contato">
+<div class="borda grade">
+<div><img src="img/itt-vertical-negativo.svg" width="170" height="131" alt="ITT, Instituto Tadao Takahashi"></div>
+<div><h2>O instituto</h2><ul><li><a href="quem-somos.html">Quem somos</a></li><li><a href="tadao.html">Tadao Takahashi</a></li><li><a href="cursos.html">Cursos</a></li><li><a href="projetos.html">Projetos</a></li><li><a href="laboratorio.html">Laboratório</a></li><li><a href="parcerias.html">Parcerias</a></li><li><a href="como-apoiar.html">Como apoiar</a></li><li><a href="empresas.html">Para empresas</a></li><li><a href="voluntariado.html">Voluntariado</a></li><li><a href="mentores.html">Seja mentor</a></li><li><a href="transparencia.html">Transparência</a></li></ul></div>
+<div><h2>Redes sociais</h2><ul><li><a href="https://www.instagram.com/institutotadaotakahashi">Instagram</a></li><li><a href="https://www.linkedin.com/company/instituto-tadao-takahashi">LinkedIn</a></li><li><a href="https://www.youtube.com/@institutotadao-ITT">YouTube</a></li></ul></div>
+<div><h2>Contato</h2><p><a href="mailto:contato@institutotadao-itt.org.br">contato@institutotadao-itt.org.br</a></p><p><a href="/fale-com-o-itt">Fale com o ITT</a></p><p>Campinas, São Paulo</p></div>
+</div>
+<div class="borda legal"><p>Instituto Tadao Takahashi. <span class="junto">CNPJ 48.016.634/0001-69</span>. <a href="privacidade.html">Política de privacidade</a></p></div>
+</footer>
+<script>
+{const b=document.getElementById('menu'),n=document.getElementById('nav');
+const abre=v=>{n.classList.toggle('aberto',v);b.setAttribute('aria-expanded',v);b.textContent=v?'Fechar':'Menu'};
+b.addEventListener('click',()=>abre(!n.classList.contains('aberto')));
+n.addEventListener('click',e=>{if(e.target.closest('a'))abre(false)})}
+</script>
+</body>
+</html>
