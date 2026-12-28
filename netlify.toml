@@ -98,3 +98,19 @@
   from = "/seja-mentor"
   to = "/mentores"
   status = 302
+
+# Inscrição com o curso já marcado. O texto depois de "entry" precisa ser idêntico ao da opção no formulário.
+[[redirects]]
+  from = "/inscricao-python"
+  to = "https://docs.google.com/forms/d/e/1FAIpQLSdxiNmZrKxMVOoQlzkq_neznEj-VK9i9_-iVeqO4ZjkUQiyRA/viewform?usp=pp_url&entry.133611517=Inform%C3%A1tica+e+programa%C3%A7%C3%A3o+para+quem+est%C3%A1+come%C3%A7ando+%28100%25+online%2C+do+8%C2%BA+ano+ao+3%C2%BA+ano+do+ensino+m%C3%A9dio%29"
+  status = 302
+
+[[redirects]]
+  from = "/inscricao-robotica"
+  to = "https://docs.google.com/forms/d/e/1FAIpQLSdxiNmZrKxMVOoQlzkq_neznEj-VK9i9_-iVeqO4ZjkUQiyRA/viewform?usp=pp_url&entry.133611517=Introdu%C3%A7%C3%A3o+%C3%A0+programa%C3%A7%C3%A3o+e+rob%C3%B3tica+%28presencial%2C+do+8%C2%BA+ano+ao+3%C2%BA+ano+do+ensino+m%C3%A9dio%29"
+  status = 302
+
+[[redirects]]
+  from = "/inscricao-impressao-3d"
+  to = "https://docs.google.com/forms/d/e/1FAIpQLSdxiNmZrKxMVOoQlzkq_neznEj-VK9i9_-iVeqO4ZjkUQiyRA/viewform?usp=pp_url&entry.133611517=Introdu%C3%A7%C3%A3o+%C3%A0+modelagem+e+impress%C3%A3o+3D+%28presencial%2C+ensino+m%C3%A9dio%2C+de+14+a+18+anos%29"
+  status = 302

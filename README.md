@@ -6,6 +6,7 @@ Versão de teste, em construção. A Netlify publica automaticamente cada altera
 - `quem-somos.html`, `tadao.html`, `projetos.html`, `parcerias.html`, `transparencia.html`: páginas institucionais
 - `laboratorio.html`: laboratório de robótica e impressão 3D
 - `voluntariado.html`: como ser voluntário
+- `como-apoiar.html`: as quatro formas de apoiar; `empresas.html`: conteúdo para empresas
 - `mentores.html`: o papel do mentor; endereços para o cartaz: `/seja-mentor` e, direto no formulário, `/quero-ser-mentor`
 - `doar.html` e `img/pix-itt*.svg`: doação por Pix, com valor livre ou de R$ 30, 50, 70 e 100; a chave é o CNPJ do ITT, publicada também no site oficial
 - `netlify.toml`: endereços curtos que abrem os seis formulários do Google (`/inscricao`, `/quero-ser-voluntario`, `/quero-ser-padrinho`, `/quero-ser-parceiro`, `/quero-receber-noticias`, `/fale-com-o-itt`). Para trocar um formulário, basta mudar o endereço ali
@@ -14,6 +15,8 @@ Versão de teste, em construção. A Netlify publica automaticamente cada altera
 - `estatuto-itt.pdf`: estatuto social, com assinaturas e rubricas cobertas
 - `estilo.css`: cores, fonte e disposição
 - `img/` e `fontes/`: imagens, logotipos e fonte Inter
+
+Os botões das páginas de curso usam `/inscricao-python`, `/inscricao-robotica` e `/inscricao-impressao-3d`, que abrem o formulário com o curso já marcado. O texto da opção em `netlify.toml` precisa ser idêntico ao do formulário: se um mudar, mudar o outro.
 
 Datas e prazos dos cursos aparecem em quatro lugares: página inicial, `cursos.html`, a página de cada curso e o formulário de inscrição no Google. Alterar todos juntos.
 
