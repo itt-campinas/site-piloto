@@ -22,6 +22,8 @@ Os botões das páginas de curso usam `/inscricao-python`, `/inscricao-robotica`
 
 A prévia do link no WhatsApp vem das marcações `og:` de cada página. O endereço da imagem é completo e aponta para o piloto: trocar em todas as páginas quando mudar o domínio.
 
+A data "Site atualizado em", no rodapé, é gravada pela Netlify a cada publicação (comando em `netlify.toml`). Não digitar a data: manter em toda página nova a marca `<!--atualizado-->`. A Política de privacidade tem data própria, alterada à mão quando o texto dela muda.
+
 Datas e prazos dos cursos aparecem em quatro lugares: página inicial, `cursos.html`, a página de cada curso e o formulário de inscrição no Google. Alterar todos juntos.
 
 Não guardar aqui senhas, dados de alunos nem rascunhos reservados: o repositório é público e mantém o histórico.
