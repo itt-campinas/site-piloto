@@ -13,10 +13,14 @@ Versão de teste, em construção. A Netlify publica automaticamente cada altera
 - `privacidade.html`: política de privacidade, versão preliminar
 - `cursos.html` e `curso-*.html`: cursos de 2027
 - `estatuto-itt.pdf`: estatuto social, com assinaturas e rubricas cobertas
+- `404.html`: aviso de página não encontrada, com endereços iniciados por `/`, porque abre em qualquer nível
+- `img/icone.svg`: ícone da aba, recorte do logotipo horizontal
 - `estilo.css`: cores, fonte e disposição
 - `img/` e `fontes/`: imagens, logotipos e fonte Inter
 
 Os botões das páginas de curso usam `/inscricao-python`, `/inscricao-robotica` e `/inscricao-impressao-3d`, que abrem o formulário com o curso já marcado. O texto da opção em `netlify.toml` precisa ser idêntico ao do formulário: se um mudar, mudar o outro.
+
+A prévia do link no WhatsApp vem das marcações `og:` de cada página. O endereço da imagem é completo e aponta para o piloto: trocar em todas as páginas quando mudar o domínio.
 
 Datas e prazos dos cursos aparecem em quatro lugares: página inicial, `cursos.html`, a página de cada curso e o formulário de inscrição no Google. Alterar todos juntos.
 
