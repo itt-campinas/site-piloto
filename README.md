@@ -13,6 +13,7 @@ Versão de teste, em construção. A Netlify publica automaticamente cada altera
 - `privacidade.html`: política de privacidade, versão preliminar
 - `cursos.html` e `curso-*.html`: cursos de 2027
 - `estatuto-itt.pdf`: estatuto social, com assinaturas e rubricas cobertas
+- `about.html`: página única em inglês, para apoiadores de outros países. O resto do site fica só em português, porque os navegadores já traduzem e três versões ficariam diferentes entre si. Quando mudarem os cursos do ano, a bolsa do LUME ou os textos de "Quem somos", atualizar também esta página
 - `404.html`: aviso de página não encontrada, com endereços iniciados por `/`, porque abre em qualquer nível
 - `img/icone.svg`: ícone da aba, recorte do logotipo horizontal
 - `estilo.css`: cores, fonte e disposição
