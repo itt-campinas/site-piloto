@@ -1,7 +1,7 @@
 [build]
   publish = "."
   # A cada publicação, grava no rodapé a data e a hora de Brasília, no lugar da marca <!--atualizado-->.
-  command = '''D=$(TZ=America/Sao_Paulo date "+%d/%m/%Y, às %Hh%M") && sed -i "s|<!--atualizado-->|<span class=\"junto\">Site atualizado em $D</span>|" *.html'''
+  command = '''D=$(TZ=America/Sao_Paulo date "+%d/%m/%Y, às %Hh%M") && sed -i "s|<!--atualizado-->|<span class=\"junto\">Site atualizado em $D</span>|" *.html && E=$(TZ=America/Sao_Paulo LC_ALL=C date "+%-d %B %Y, %H:%M") && sed -i "s|<!--updated-->|<span class=\"junto\">Site updated on $E (Brazil)</span>|" about.html'''
 
 # Piloto: impede a indexação por buscadores. Remover quando o site for oficial.
 [[headers]]
