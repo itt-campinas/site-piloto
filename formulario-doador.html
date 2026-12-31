@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Recibo, notícias e doação mensal | ITT</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Obrigado por ajudar! Diga o que deseja receber.">
+<link rel="icon" href="img/icone.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Recibo, notícias e doação mensal | ITT">
+<meta property="og:description" content="Obrigado por ajudar! Diga o que deseja receber.">
+<meta property="og:image" content="https://site-piloto-toov.netlify.app/img/turma.jpg">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<p class="piloto borda">Versão de teste, em construção. O site oficial é <a href="https://www.institutotadao-itt.org.br">institutotadao-itt.org.br</a>.</p>
+<header class="borda">
+<a href="index.html"><img src="img/itt-horizontal.svg" width="210" height="64" alt="ITT, Instituto Tadao Takahashi: página inicial"></a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Principal">
+<a href="quem-somos.html">Quem somos</a>
+<a href="cursos.html">Cursos</a>
+<a href="projetos.html">Projetos</a>
+<a href="parcerias.html">Parcerias</a>
+<a href="transparencia.html">Transparência</a>
+<a href="#contato">Contato</a>
+<a class="botao" href="como-apoiar.html">Como apoiar</a>
+</nav>
+</header>
+<main>
+<section class="borda titulo"><h1>Recibo, notícias e doação mensal</h1><p>Obrigado por ajudar! Diga o que deseja receber.</p></section>
+<section class="secao borda"><form id="formulario" class="formulario" data-formulario="doador" novalidate>
+<noscript><p class="aviso">Este formulário precisa do JavaScript ligado. Se preferir, escreva para contato@institutotadao-itt.org.br.</p></noscript>
+<div class="campo" data-campo="nome" data-obrigatorio><label for="c-nome">Nome completo</label><input id="c-nome" name="nome" type="text" maxlength="120" autocomplete="name" aria-describedby="erro-nome"><span class="erro" id="erro-nome"></span></div>
+<div class="campo" data-campo="email" data-obrigatorio><label for="c-email">E-mail</label><small class="dica" id="dica-email">O protocolo e a resposta vão para este endereço</small><input id="c-email" name="email" type="email" maxlength="200" autocomplete="email" aria-describedby="dica-email erro-email"><span class="erro" id="erro-email"></span></div>
+<div class="campo" data-campo="telefone"><label for="c-telefone">Celular com WhatsApp <small>(opcional)</small></label><small class="dica" id="dica-telefone">Com DDD</small><input id="c-telefone" name="telefone" type="tel" maxlength="30" autocomplete="tel" aria-describedby="dica-telefone erro-telefone"><span class="erro" id="erro-telefone"></span></div>
+<fieldset class="campo" data-campo="pedido" data-obrigatorio aria-describedby="dica-pedido erro-pedido"><legend>O que deseja receber?</legend><small class="dica" id="dica-pedido">Marque uma ou mais</small><div class="opcoes"><label><input type="checkbox" name="pedido" value="Recibo da doação"><span>Recibo da doação</span></label><label><input type="checkbox" name="pedido" value="Notícias dos projetos"><span>Notícias dos projetos</span></label><label><input type="checkbox" name="pedido" value="Mensagem mensal com o Pix, para doar todo mês"><span>Mensagem mensal com o Pix, para doar todo mês</span></label></div><span class="erro" id="erro-pedido"></span></fieldset>
+<div class="campo" data-campo="valor"><label for="c-valor">Valor da doação mensal <small>(opcional)</small></label><small class="dica" id="dica-valor">Só para quem quer doar todo mês. Exemplo: R$ 50. Você pode mudar ou parar quando quiser</small><input id="c-valor" name="valor" type="text" maxlength="200" autocomplete="off" aria-describedby="dica-valor erro-valor"><span class="erro" id="erro-valor"></span></div>
+<div class="campo" data-campo="doacao"><label for="c-doacao">Data e valor da doação feita <small>(opcional)</small></label><small class="dica" id="dica-doacao">Só para quem quer o recibo. Ajuda a localizar o seu Pix</small><input id="c-doacao" name="doacao" type="text" maxlength="200" autocomplete="off" aria-describedby="dica-doacao erro-doacao"><span class="erro" id="erro-doacao"></span></div>
+<fieldset class="campo" data-campo="contato" data-obrigatorio aria-describedby="erro-contato"><legend>Por onde prefere receber?</legend><div class="opcoes"><label><input type="radio" name="contato" value="E-mail"><span>E-mail</span></label><label><input type="radio" name="contato" value="WhatsApp"><span>WhatsApp</span></label></div><span class="erro" id="erro-contato"></span></fieldset>
+<fieldset class="campo" data-campo="conheceu" aria-describedby="erro-conheceu"><legend>Como conheceu o ITT? <small>(opcional)</small></legend><div class="opcoes"><label><input type="radio" name="conheceu" value="Instagram"><span>Instagram</span></label><label><input type="radio" name="conheceu" value="Facebook"><span>Facebook</span></label><label><input type="radio" name="conheceu" value="LinkedIn"><span>LinkedIn</span></label><label><input type="radio" name="conheceu" value="Escola"><span>Escola</span></label><label><input type="radio" name="conheceu" value="Indicação de amigo ou parente"><span>Indicação de amigo ou parente</span></label><label><input type="radio" name="conheceu" value="Cartaz"><span>Cartaz</span></label><label><input type="radio" name="conheceu" value="Busca na internet"><span>Busca na internet</span></label><label><input type="radio" name="conheceu" value="Outro"><span>Outro</span></label></div><span class="erro" id="erro-conheceu"></span></fieldset>
+<div class="campo" data-campo="aceite" data-obrigatorio><label class="aceite"><input type="checkbox" name="aceite" value="sim" aria-describedby="dica-aceite erro-aceite"><span>Autorizo o ITT a usar estes dados para enviar o que pedi. Você pode pedir para não receber mais mensagens quando quiser. <a href="privacidade.html" target="_blank" rel="noopener">Política de privacidade</a></span></label><span class="erro" id="erro-aceite"></span></div>
+<div class="vazio" aria-hidden="true"><label>Não preencha<input name="sobrenome2" tabindex="-1" autocomplete="off"></label></div>
+<p id="erro-geral" class="erro" role="alert"></p>
+<button class="botao" type="submit">Enviar</button>
+</form>
+<div id="enviado" class="enviado" hidden><h2 tabindex="-1">Recebemos, obrigado!</h2><p id="prazo">Uma pessoa do ITT responde em até 2 dias úteis.</p><p id="com-protocolo">O seu protocolo é <strong id="protocolo"></strong>. O número também segue para o seu e-mail. Se não chegar em alguns minutos, olhe a caixa de spam.</p><p class="volta"><a href="index.html">Voltar à página inicial</a></p></div>
+</section>
+<script src="formulario.js"></script>
+</main>
+<footer id="contato">
+<div class="borda grade">
+<div><img src="img/itt-vertical-negativo.svg" width="170" height="131" alt="ITT, Instituto Tadao Takahashi"></div>
+<div><h2>O instituto</h2><ul><li><a href="quem-somos.html">Quem somos</a></li><li><a href="tadao.html">Tadao Takahashi</a></li><li><a href="cursos.html">Cursos</a></li><li><a href="projetos.html">Projetos</a></li><li><a href="laboratorio.html">Laboratório</a></li><li><a href="parcerias.html">Parcerias</a></li><li><a href="como-apoiar.html">Como apoiar</a></li><li><a href="empresas.html">Para empresas</a></li><li><a href="voluntariado.html" aria-current="page">Voluntariado</a></li><li><a href="mentores.html">Seja mentor</a></li><li><a href="transparencia.html">Transparência</a></li><li><a lang="en" href="about.html">About ITT</a></li></ul></div>
+<div><h2>Redes sociais</h2><ul><li><a href="https://www.instagram.com/institutotadaotakahashi">Instagram</a></li><li><a href="https://www.linkedin.com/company/instituto-tadao-takahashi">LinkedIn</a></li><li><a href="https://www.youtube.com/@institutotadao-ITT">YouTube</a></li></ul></div>
+<div><h2>Contato</h2><p><a href="mailto:contato@institutotadao-itt.org.br">contato@institutotadao-itt.org.br</a></p><p><a href="/fale-com-o-itt">Fale com o ITT</a></p><p>Campinas, São Paulo</p></div>
+</div>
+<div class="borda legal"><p>Instituto Tadao Takahashi. <span class="junto">CNPJ 48.016.634/0001-69</span>. <a href="privacidade.html">Política de privacidade</a>. <!--atualizado--></p></div>
+</footer>
+<script>
+{const b=document.getElementById('menu'),n=document.getElementById('nav');
+const abre=v=>{n.classList.toggle('aberto',v);b.setAttribute('aria-expanded',v);b.textContent=v?'Fechar':'Menu'};
+b.addEventListener('click',()=>abre(!n.classList.contains('aberto')));
+n.addEventListener('click',e=>{if(e.target.closest('a'))abre(false)})}
+</script>
+</body>
+</html>

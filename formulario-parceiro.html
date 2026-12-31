@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Quero ser parceiro ou patrocinador | ITT</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Conte sobre a sua empresa e como ela gostaria de participar.">
+<link rel="icon" href="img/icone.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Quero ser parceiro ou patrocinador | ITT">
+<meta property="og:description" content="Conte sobre a sua empresa e como ela gostaria de participar.">
+<meta property="og:image" content="https://site-piloto-toov.netlify.app/img/turma.jpg">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<p class="piloto borda">Versão de teste, em construção. O site oficial é <a href="https://www.institutotadao-itt.org.br">institutotadao-itt.org.br</a>.</p>
+<header class="borda">
+<a href="index.html"><img src="img/itt-horizontal.svg" width="210" height="64" alt="ITT, Instituto Tadao Takahashi: página inicial"></a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Principal">
+<a href="quem-somos.html">Quem somos</a>
+<a href="cursos.html">Cursos</a>
+<a href="projetos.html">Projetos</a>
+<a href="parcerias.html">Parcerias</a>
+<a href="transparencia.html">Transparência</a>
+<a href="#contato">Contato</a>
+<a class="botao" href="como-apoiar.html">Como apoiar</a>
+</nav>
+</header>
+<main>
+<section class="borda titulo"><h1>Quero ser parceiro ou patrocinador</h1><p>Conte sobre a sua empresa e como ela gostaria de participar.</p></section>
+<section class="secao borda"><form id="formulario" class="formulario" data-formulario="parceiro" novalidate>
+<noscript><p class="aviso">Este formulário precisa do JavaScript ligado. Se preferir, escreva para contato@institutotadao-itt.org.br.</p></noscript>
+<div class="campo" data-campo="empresa" data-obrigatorio><label for="c-empresa">Nome da empresa</label><input id="c-empresa" name="empresa" type="text" maxlength="200" autocomplete="organization" aria-describedby="erro-empresa"><span class="erro" id="erro-empresa"></span></div>
+<div class="campo" data-campo="site"><label for="c-site">Site da empresa <small>(opcional)</small></label><input id="c-site" name="site" type="text" maxlength="200" autocomplete="url" aria-describedby="erro-site"><span class="erro" id="erro-site"></span></div>
+<div class="campo" data-campo="nome" data-obrigatorio><label for="c-nome">Seu nome</label><input id="c-nome" name="nome" type="text" maxlength="120" autocomplete="name" aria-describedby="erro-nome"><span class="erro" id="erro-nome"></span></div>
+<div class="campo" data-campo="cargo" data-obrigatorio><label for="c-cargo">Seu cargo</label><input id="c-cargo" name="cargo" type="text" maxlength="200" autocomplete="organization-title" aria-describedby="erro-cargo"><span class="erro" id="erro-cargo"></span></div>
+<div class="campo" data-campo="email" data-obrigatorio><label for="c-email">E-mail de trabalho</label><small class="dica" id="dica-email">O protocolo e a resposta vão para este endereço</small><input id="c-email" name="email" type="email" maxlength="200" autocomplete="email" aria-describedby="dica-email erro-email"><span class="erro" id="erro-email"></span></div>
+<div class="campo" data-campo="telefone" data-obrigatorio><label for="c-telefone">Celular com WhatsApp</label><small class="dica" id="dica-telefone">Com DDD</small><input id="c-telefone" name="telefone" type="tel" maxlength="30" autocomplete="tel" aria-describedby="dica-telefone erro-telefone"><span class="erro" id="erro-telefone"></span></div>
+<div class="campo" data-campo="cidade" data-obrigatorio><label for="c-cidade">Cidade e estado</label><input id="c-cidade" name="cidade" type="text" maxlength="200" autocomplete="address-level2" aria-describedby="erro-cidade"><span class="erro" id="erro-cidade"></span></div>
+<fieldset class="campo" data-campo="apoio" data-obrigatorio aria-describedby="dica-apoio erro-apoio"><legend>Forma de apoio</legend><small class="dica" id="dica-apoio">Marque uma ou mais</small><div class="opcoes"><label><input type="checkbox" name="apoio" value="Patrocínio de projeto"><span>Patrocínio de projeto</span></label><label><input type="checkbox" name="apoio" value="Doação de equipamentos"><span>Doação de equipamentos</span></label><label><input type="checkbox" name="apoio" value="Voluntariado corporativo"><span>Voluntariado corporativo</span></label><label><input type="checkbox" name="apoio" value="Conhecimento técnico"><span>Conhecimento técnico</span></label><label><input type="checkbox" name="apoio" value="Outra"><span>Outra</span></label></div><span class="erro" id="erro-apoio"></span></fieldset>
+<fieldset class="campo" data-campo="projeto" aria-describedby="erro-projeto"><legend>Projeto de interesse <small>(opcional)</small></legend><div class="opcoes"><label><input type="radio" name="projeto" value="Cursos"><span>Cursos</span></label><label><input type="radio" name="projeto" value="Laboratório"><span>Laboratório</span></label><label><input type="radio" name="projeto" value="LUME"><span>LUME</span></label><label><input type="radio" name="projeto" value="Formação de professores"><span>Formação de professores</span></label><label><input type="radio" name="projeto" value="Ainda não sei"><span>Ainda não sei</span></label></div><span class="erro" id="erro-projeto"></span></fieldset>
+<div class="campo" data-campo="mensagem"><label for="c-mensagem">Conte sua ideia <small>(opcional)</small></label><textarea id="c-mensagem" name="mensagem" rows="5" maxlength="2000" aria-describedby="erro-mensagem"></textarea><span class="erro" id="erro-mensagem"></span></div>
+<fieldset class="campo" data-campo="conheceu" aria-describedby="erro-conheceu"><legend>Como conheceu o ITT? <small>(opcional)</small></legend><div class="opcoes"><label><input type="radio" name="conheceu" value="Instagram"><span>Instagram</span></label><label><input type="radio" name="conheceu" value="Facebook"><span>Facebook</span></label><label><input type="radio" name="conheceu" value="LinkedIn"><span>LinkedIn</span></label><label><input type="radio" name="conheceu" value="Escola"><span>Escola</span></label><label><input type="radio" name="conheceu" value="Indicação de amigo ou parente"><span>Indicação de amigo ou parente</span></label><label><input type="radio" name="conheceu" value="Cartaz"><span>Cartaz</span></label><label><input type="radio" name="conheceu" value="Busca na internet"><span>Busca na internet</span></label><label><input type="radio" name="conheceu" value="Outro"><span>Outro</span></label></div><span class="erro" id="erro-conheceu"></span></fieldset>
+<div class="campo" data-campo="aceite" data-obrigatorio><label class="aceite"><input type="checkbox" name="aceite" value="sim" aria-describedby="erro-aceite"><span>Autorizo o ITT a usar estes dados para responder ao meu contato.  <a href="privacidade.html" target="_blank" rel="noopener">Política de privacidade</a></span></label><span class="erro" id="erro-aceite"></span></div>
+<div class="vazio" aria-hidden="true"><label>Não preencha<input name="sobrenome2" tabindex="-1" autocomplete="off"></label></div>
+<p id="erro-geral" class="erro" role="alert"></p>
+<button class="botao" type="submit">Enviar</button>
+</form>
+<div id="enviado" class="enviado" hidden><h2 tabindex="-1">Recebemos, obrigado!</h2><p id="prazo">Uma pessoa do ITT responde em até 2 dias úteis.</p><p id="com-protocolo">O seu protocolo é <strong id="protocolo"></strong>. O número também segue para o seu e-mail. Se não chegar em alguns minutos, olhe a caixa de spam.</p><p class="volta"><a href="index.html">Voltar à página inicial</a></p></div>
+</section>
+<script src="formulario.js"></script>
+</main>
+<footer id="contato">
+<div class="borda grade">
+<div><img src="img/itt-vertical-negativo.svg" width="170" height="131" alt="ITT, Instituto Tadao Takahashi"></div>
+<div><h2>O instituto</h2><ul><li><a href="quem-somos.html">Quem somos</a></li><li><a href="tadao.html">Tadao Takahashi</a></li><li><a href="cursos.html">Cursos</a></li><li><a href="projetos.html">Projetos</a></li><li><a href="laboratorio.html">Laboratório</a></li><li><a href="parcerias.html">Parcerias</a></li><li><a href="como-apoiar.html">Como apoiar</a></li><li><a href="empresas.html">Para empresas</a></li><li><a href="voluntariado.html" aria-current="page">Voluntariado</a></li><li><a href="mentores.html">Seja mentor</a></li><li><a href="transparencia.html">Transparência</a></li><li><a lang="en" href="about.html">About ITT</a></li></ul></div>
+<div><h2>Redes sociais</h2><ul><li><a href="https://www.instagram.com/institutotadaotakahashi">Instagram</a></li><li><a href="https://www.linkedin.com/company/instituto-tadao-takahashi">LinkedIn</a></li><li><a href="https://www.youtube.com/@institutotadao-ITT">YouTube</a></li></ul></div>
+<div><h2>Contato</h2><p><a href="mailto:contato@institutotadao-itt.org.br">contato@institutotadao-itt.org.br</a></p><p><a href="/fale-com-o-itt">Fale com o ITT</a></p><p>Campinas, São Paulo</p></div>
+</div>
+<div class="borda legal"><p>Instituto Tadao Takahashi. <span class="junto">CNPJ 48.016.634/0001-69</span>. <a href="privacidade.html">Política de privacidade</a>. <!--atualizado--></p></div>
+</footer>
+<script>
+{const b=document.getElementById('menu'),n=document.getElementById('nav');
+const abre=v=>{n.classList.toggle('aberto',v);b.setAttribute('aria-expanded',v);b.textContent=v?'Fechar':'Menu'};
+b.addEventListener('click',()=>abre(!n.classList.contains('aberto')));
+n.addEventListener('click',e=>{if(e.target.closest('a'))abre(false)})}
+</script>
+</body>
+</html>

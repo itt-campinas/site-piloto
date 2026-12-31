@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Quero ser voluntário | ITT</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Conte quem é você e como gostaria de ajudar.">
+<link rel="icon" href="img/icone.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Quero ser voluntário | ITT">
+<meta property="og:description" content="Conte quem é você e como gostaria de ajudar.">
+<meta property="og:image" content="https://site-piloto-toov.netlify.app/img/turma.jpg">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<p class="piloto borda">Versão de teste, em construção. O site oficial é <a href="https://www.institutotadao-itt.org.br">institutotadao-itt.org.br</a>.</p>
+<header class="borda">
+<a href="index.html"><img src="img/itt-horizontal.svg" width="210" height="64" alt="ITT, Instituto Tadao Takahashi: página inicial"></a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Principal">
+<a href="quem-somos.html">Quem somos</a>
+<a href="cursos.html">Cursos</a>
+<a href="projetos.html">Projetos</a>
+<a href="parcerias.html">Parcerias</a>
+<a href="transparencia.html">Transparência</a>
+<a href="#contato">Contato</a>
+<a class="botao" href="como-apoiar.html">Como apoiar</a>
+</nav>
+</header>
+<main>
+<section class="borda titulo"><h1>Quero ser voluntário</h1><p>Conte quem é você e como gostaria de ajudar.</p></section>
+<section class="secao borda"><form id="formulario" class="formulario" data-formulario="voluntario" novalidate>
+<noscript><p class="aviso">Este formulário precisa do JavaScript ligado. Se preferir, escreva para contato@institutotadao-itt.org.br.</p></noscript>
+<div class="campo" data-campo="nome" data-obrigatorio><label for="c-nome">Nome completo</label><input id="c-nome" name="nome" type="text" maxlength="120" autocomplete="name" aria-describedby="erro-nome"><span class="erro" id="erro-nome"></span></div>
+<div class="campo" data-campo="email" data-obrigatorio><label for="c-email">E-mail</label><small class="dica" id="dica-email">O protocolo e a resposta vão para este endereço</small><input id="c-email" name="email" type="email" maxlength="200" autocomplete="email" aria-describedby="dica-email erro-email"><span class="erro" id="erro-email"></span></div>
+<div class="campo" data-campo="telefone" data-obrigatorio><label for="c-telefone">Celular com WhatsApp</label><small class="dica" id="dica-telefone">Com DDD</small><input id="c-telefone" name="telefone" type="tel" maxlength="30" autocomplete="tel" aria-describedby="dica-telefone erro-telefone"><span class="erro" id="erro-telefone"></span></div>
+<div class="campo" data-campo="cidade" data-obrigatorio><label for="c-cidade">Cidade e estado</label><input id="c-cidade" name="cidade" type="text" maxlength="200" autocomplete="address-level2" aria-describedby="erro-cidade"><span class="erro" id="erro-cidade"></span></div>
+<fieldset class="campo" data-campo="maior" data-obrigatorio aria-describedby="dica-maior erro-maior"><legend>Tem 18 anos ou mais?</legend><small class="dica" id="dica-maior">O voluntariado do ITT é para adultos</small><div class="opcoes"><label><input type="radio" name="maior" value="Sim"><span>Sim</span></label><label><input type="radio" name="maior" value="Não"><span>Não</span></label></div><span class="erro" id="erro-maior"></span></fieldset>
+<fieldset class="campo" data-campo="areas" data-obrigatorio aria-describedby="dica-areas erro-areas"><legend>Áreas de interesse</legend><small class="dica" id="dica-areas">Marque uma ou mais</small><div class="opcoes"><label><input type="checkbox" name="areas" value="Educação e mentoria"><span>Educação e mentoria</span></label><label><input type="checkbox" name="areas" value="Tecnologia e programação"><span>Tecnologia e programação</span></label><label><input type="checkbox" name="areas" value="Apoio pedagógico"><span>Apoio pedagógico</span></label><label><input type="checkbox" name="areas" value="Comunicação"><span>Comunicação</span></label><label><input type="checkbox" name="areas" value="Eventos e projetos especiais"><span>Eventos e projetos especiais</span></label><label><input type="checkbox" name="areas" value="Administração e finanças"><span>Administração e finanças</span></label></div><span class="erro" id="erro-areas"></span></fieldset>
+<div class="campo" data-campo="experiencia" data-obrigatorio><label for="c-experiencia">Profissão e experiência</label><small class="dica" id="dica-experiencia">Um resumo curto</small><textarea id="c-experiencia" name="experiencia" rows="5" maxlength="2000" aria-describedby="dica-experiencia erro-experiencia"></textarea><span class="erro" id="erro-experiencia"></span></div>
+<fieldset class="campo" data-campo="tempo" data-obrigatorio aria-describedby="erro-tempo"><legend>Tempo disponível por semana</legend><div class="opcoes"><label><input type="radio" name="tempo" value="Até 2 horas"><span>Até 2 horas</span></label><label><input type="radio" name="tempo" value="De 3 a 5 horas"><span>De 3 a 5 horas</span></label><label><input type="radio" name="tempo" value="Mais de 5 horas"><span>Mais de 5 horas</span></label></div><span class="erro" id="erro-tempo"></span></fieldset>
+<fieldset class="campo" data-campo="dias" aria-describedby="dica-dias erro-dias"><legend>Dias e períodos disponíveis <small>(opcional)</small></legend><small class="dica" id="dica-dias">Marque todos os que servirem</small><div class="opcoes dias"><label><input type="checkbox" name="dias" value="Segunda de manhã"><span>Segunda de manhã</span></label><label><input type="checkbox" name="dias" value="Segunda à tarde"><span>Segunda à tarde</span></label><label><input type="checkbox" name="dias" value="Segunda à noite"><span>Segunda à noite</span></label><label><input type="checkbox" name="dias" value="Terça de manhã"><span>Terça de manhã</span></label><label><input type="checkbox" name="dias" value="Terça à tarde"><span>Terça à tarde</span></label><label><input type="checkbox" name="dias" value="Terça à noite"><span>Terça à noite</span></label><label><input type="checkbox" name="dias" value="Quarta de manhã"><span>Quarta de manhã</span></label><label><input type="checkbox" name="dias" value="Quarta à tarde"><span>Quarta à tarde</span></label><label><input type="checkbox" name="dias" value="Quarta à noite"><span>Quarta à noite</span></label><label><input type="checkbox" name="dias" value="Quinta de manhã"><span>Quinta de manhã</span></label><label><input type="checkbox" name="dias" value="Quinta à tarde"><span>Quinta à tarde</span></label><label><input type="checkbox" name="dias" value="Quinta à noite"><span>Quinta à noite</span></label><label><input type="checkbox" name="dias" value="Sexta de manhã"><span>Sexta de manhã</span></label><label><input type="checkbox" name="dias" value="Sexta à tarde"><span>Sexta à tarde</span></label><label><input type="checkbox" name="dias" value="Sexta à noite"><span>Sexta à noite</span></label><label><input type="checkbox" name="dias" value="Sábado de manhã"><span>Sábado de manhã</span></label><label><input type="checkbox" name="dias" value="Sábado à tarde"><span>Sábado à tarde</span></label><label><input type="checkbox" name="dias" value="Sábado à noite"><span>Sábado à noite</span></label></div><span class="erro" id="erro-dias"></span></fieldset>
+<fieldset class="campo" data-campo="forma" data-obrigatorio aria-describedby="erro-forma"><legend>Como prefere participar?</legend><div class="opcoes"><label><input type="radio" name="forma" value="A distância"><span>A distância</span></label><label><input type="radio" name="forma" value="Presencialmente, em Campinas"><span>Presencialmente, em Campinas</span></label><label><input type="radio" name="forma" value="Das duas formas"><span>Das duas formas</span></label></div><span class="erro" id="erro-forma"></span></fieldset>
+<div class="campo" data-campo="linkedin"><label for="c-linkedin">Perfil no LinkedIn <small>(opcional)</small></label><input id="c-linkedin" name="linkedin" type="text" maxlength="200" autocomplete="url" aria-describedby="erro-linkedin"><span class="erro" id="erro-linkedin"></span></div>
+<fieldset class="campo" data-campo="conheceu" aria-describedby="erro-conheceu"><legend>Como conheceu o ITT? <small>(opcional)</small></legend><div class="opcoes"><label><input type="radio" name="conheceu" value="Instagram"><span>Instagram</span></label><label><input type="radio" name="conheceu" value="Facebook"><span>Facebook</span></label><label><input type="radio" name="conheceu" value="LinkedIn"><span>LinkedIn</span></label><label><input type="radio" name="conheceu" value="Escola"><span>Escola</span></label><label><input type="radio" name="conheceu" value="Indicação de amigo ou parente"><span>Indicação de amigo ou parente</span></label><label><input type="radio" name="conheceu" value="Indicação de um mentor do ITT"><span>Indicação de um mentor do ITT</span></label><label><input type="radio" name="conheceu" value="Cartaz"><span>Cartaz</span></label><label><input type="radio" name="conheceu" value="Busca na internet"><span>Busca na internet</span></label><label><input type="radio" name="conheceu" value="Outro"><span>Outro</span></label></div><span class="erro" id="erro-conheceu"></span></fieldset>
+<div class="campo" data-campo="aceite" data-obrigatorio><label class="aceite"><input type="checkbox" name="aceite" value="sim" aria-describedby="erro-aceite"><span>Autorizo o ITT a usar estes dados para responder ao meu contato.  <a href="privacidade.html" target="_blank" rel="noopener">Política de privacidade</a></span></label><span class="erro" id="erro-aceite"></span></div>
+<div class="vazio" aria-hidden="true"><label>Não preencha<input name="sobrenome2" tabindex="-1" autocomplete="off"></label></div>
+<p id="erro-geral" class="erro" role="alert"></p>
+<button class="botao" type="submit">Enviar</button>
+</form>
+<div id="enviado" class="enviado" hidden><h2 tabindex="-1">Recebemos, obrigado!</h2><p id="prazo">Uma pessoa do ITT responde em até 2 dias úteis.</p><p id="com-protocolo">O seu protocolo é <strong id="protocolo"></strong>. O número também segue para o seu e-mail. Se não chegar em alguns minutos, olhe a caixa de spam.</p><p class="volta"><a href="index.html">Voltar à página inicial</a></p></div>
+</section>
+<script src="formulario.js"></script>
+</main>
+<footer id="contato">
+<div class="borda grade">
+<div><img src="img/itt-vertical-negativo.svg" width="170" height="131" alt="ITT, Instituto Tadao Takahashi"></div>
+<div><h2>O instituto</h2><ul><li><a href="quem-somos.html">Quem somos</a></li><li><a href="tadao.html">Tadao Takahashi</a></li><li><a href="cursos.html">Cursos</a></li><li><a href="projetos.html">Projetos</a></li><li><a href="laboratorio.html">Laboratório</a></li><li><a href="parcerias.html">Parcerias</a></li><li><a href="como-apoiar.html">Como apoiar</a></li><li><a href="empresas.html">Para empresas</a></li><li><a href="voluntariado.html" aria-current="page">Voluntariado</a></li><li><a href="mentores.html">Seja mentor</a></li><li><a href="transparencia.html">Transparência</a></li><li><a lang="en" href="about.html">About ITT</a></li></ul></div>
+<div><h2>Redes sociais</h2><ul><li><a href="https://www.instagram.com/institutotadaotakahashi">Instagram</a></li><li><a href="https://www.linkedin.com/company/instituto-tadao-takahashi">LinkedIn</a></li><li><a href="https://www.youtube.com/@institutotadao-ITT">YouTube</a></li></ul></div>
+<div><h2>Contato</h2><p><a href="mailto:contato@institutotadao-itt.org.br">contato@institutotadao-itt.org.br</a></p><p><a href="/fale-com-o-itt">Fale com o ITT</a></p><p>Campinas, São Paulo</p></div>
+</div>
+<div class="borda legal"><p>Instituto Tadao Takahashi. <span class="junto">CNPJ 48.016.634/0001-69</span>. <a href="privacidade.html">Política de privacidade</a>. <!--atualizado--></p></div>
+</footer>
+<script>
+{const b=document.getElementById('menu'),n=document.getElementById('nav');
+const abre=v=>{n.classList.toggle('aberto',v);b.setAttribute('aria-expanded',v);b.textContent=v?'Fechar':'Menu'};
+b.addEventListener('click',()=>abre(!n.classList.contains('aberto')));
+n.addEventListener('click',e=>{if(e.target.closest('a'))abre(false)})}
+</script>
+</body>
+</html>
