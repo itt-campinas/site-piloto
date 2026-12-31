@@ -9,7 +9,8 @@ Versão de teste, em construção. A Netlify publica automaticamente cada altera
 - `como-apoiar.html`: as quatro formas de apoiar; `empresas.html`: conteúdo para empresas
 - `mentores.html`: o papel do mentor; endereços para o cartaz: `/seja-mentor` e, direto no formulário, `/quero-ser-mentor`
 - `doar.html` e `img/pix-itt*.svg`: doação por Pix, com valor livre ou de R$ 30, 50, 70 e 100; a chave é o CNPJ do ITT, publicada também no site oficial
-- `netlify.toml`: endereços curtos que abrem os seis formulários do Google (`/inscricao`, `/quero-ser-voluntario`, `/quero-ser-padrinho`, `/quero-ser-parceiro`, `/quero-receber-noticias`, `/fale-com-o-itt`). Para trocar um formulário, basta mudar o endereço ali
+- `formulario-*.html` e `formulario.js`: os cinco formulários próprios. Cada envio vira uma entrada no CRM (repositório `crm-teste`), e a pessoa recebe um protocolo por e-mail. Endereços curtos: `/fale-com-o-itt`, `/quero-ser-voluntario`, `/quero-ser-padrinho`, `/quero-ser-parceiro` e `/quero-receber-noticias`
+- `netlify.toml`: os endereços curtos. A inscrição em cursos (`/inscricao`) continua no Google Forms
 - `privacidade.html`: política de privacidade, versão preliminar
 - `cursos.html` e `curso-*.html`: cursos de 2027
 - `estatuto-itt.pdf`: estatuto social, com assinaturas e rubricas cobertas
@@ -20,6 +21,8 @@ Versão de teste, em construção. A Netlify publica automaticamente cada altera
 - `img/` e `fontes/`: imagens, logotipos e fonte Inter
 
 Os botões das páginas de curso usam `/inscricao-python`, `/inscricao-robotica` e `/inscricao-impressao-3d`, que abrem o formulário com o curso já marcado. O texto da opção em `netlify.toml` precisa ser idêntico ao do formulário: se um mudar, mudar o outro.
+
+**Mudou um campo de formulário?** O CRM só aceita os campos que conhece. Mudar também `netlify/lib/formularios.js`, no `crm-teste`. Se o endereço do site mudar, incluí-lo em `ORIGENS`, em `netlify/lib/site.js`; se o do CRM mudar, trocar `DESTINO`, em `formulario.js`. Os formulários gravam no CRM de verdade: num teste, use um nome que comece com "Teste" e apague a ficha depois.
 
 A prévia do link no WhatsApp vem das marcações `og:` de cada página. O endereço da imagem é completo e aponta para o piloto: trocar em todas as páginas quando mudar o domínio.
 

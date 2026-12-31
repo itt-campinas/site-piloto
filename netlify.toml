@@ -9,7 +9,33 @@
   [headers.values]
     X-Robots-Tag = "noindex, nofollow"
 
-# Formulários do Google: trocar aqui quando sair a versão definitiva.
+# Endereços curtos dos formulários do site, que gravam direto no CRM.
+[[redirects]]
+  from = "/fale-com-o-itt"
+  to = "/formulario-contato.html"
+  status = 200
+
+[[redirects]]
+  from = "/quero-ser-voluntario"
+  to = "/formulario-voluntario.html"
+  status = 200
+
+[[redirects]]
+  from = "/quero-ser-padrinho"
+  to = "/formulario-padrinho.html"
+  status = 200
+
+[[redirects]]
+  from = "/quero-ser-parceiro"
+  to = "/formulario-parceiro.html"
+  status = 200
+
+[[redirects]]
+  from = "/quero-receber-noticias"
+  to = "/formulario-doador.html"
+  status = 200
+
+# Inscrição em cursos: continua no Google Forms, com planilha no Drive do ITT.
 [[redirects]]
   from = "/inscricao"
   to = "https://docs.google.com/forms/d/e/1FAIpQLSdxiNmZrKxMVOoQlzkq_neznEj-VK9i9_-iVeqO4ZjkUQiyRA/viewform"
@@ -25,75 +51,10 @@
   to = "https://docs.google.com/forms/d/e/1FAIpQLSdxiNmZrKxMVOoQlzkq_neznEj-VK9i9_-iVeqO4ZjkUQiyRA/viewform"
   status = 302
 
-[[redirects]]
-  from = "/quero-ser-voluntario"
-  to = "https://docs.google.com/forms/d/e/1FAIpQLSddMog-vvNsRriEjFwo_o5AgTEs69Lp9iYvwKUbKlUJzxzc1Q/viewform"
-  status = 302
-
-[[redirects]]
-  from = "/formulario-voluntario"
-  to = "https://docs.google.com/forms/d/e/1FAIpQLSddMog-vvNsRriEjFwo_o5AgTEs69Lp9iYvwKUbKlUJzxzc1Q/viewform"
-  status = 302
-
-[[redirects]]
-  from = "/formulario-voluntario.html"
-  to = "https://docs.google.com/forms/d/e/1FAIpQLSddMog-vvNsRriEjFwo_o5AgTEs69Lp9iYvwKUbKlUJzxzc1Q/viewform"
-  status = 302
-
-[[redirects]]
-  from = "/quero-ser-padrinho"
-  to = "https://docs.google.com/forms/d/e/1FAIpQLScQlwYax3wwnynDAri1Gs7BCJvw8w1HV-rakbzXIiUqLELSRg/viewform"
-  status = 302
-
-[[redirects]]
-  from = "/formulario-padrinho"
-  to = "https://docs.google.com/forms/d/e/1FAIpQLScQlwYax3wwnynDAri1Gs7BCJvw8w1HV-rakbzXIiUqLELSRg/viewform"
-  status = 302
-
-[[redirects]]
-  from = "/formulario-padrinho.html"
-  to = "https://docs.google.com/forms/d/e/1FAIpQLScQlwYax3wwnynDAri1Gs7BCJvw8w1HV-rakbzXIiUqLELSRg/viewform"
-  status = 302
-
-[[redirects]]
-  from = "/quero-ser-parceiro"
-  to = "https://docs.google.com/forms/d/e/1FAIpQLSeNS_2-xLY-QlviJjD-_k2Ht1GFTKKpNKbtNKozFiHNCw8NiA/viewform"
-  status = 302
-
-[[redirects]]
-  from = "/formulario-parceiro"
-  to = "https://docs.google.com/forms/d/e/1FAIpQLSeNS_2-xLY-QlviJjD-_k2Ht1GFTKKpNKbtNKozFiHNCw8NiA/viewform"
-  status = 302
-
-[[redirects]]
-  from = "/formulario-parceiro.html"
-  to = "https://docs.google.com/forms/d/e/1FAIpQLSeNS_2-xLY-QlviJjD-_k2Ht1GFTKKpNKbtNKozFiHNCw8NiA/viewform"
-  status = 302
-
-[[redirects]]
-  from = "/fale-com-o-itt"
-  to = "https://docs.google.com/forms/d/e/1FAIpQLSejf0hRLfickeKBTQS5-o4-8kVg8CV1EwgeGT01h1a6layHvw/viewform"
-  status = 302
-
-[[redirects]]
-  from = "/formulario-contato"
-  to = "https://docs.google.com/forms/d/e/1FAIpQLSejf0hRLfickeKBTQS5-o4-8kVg8CV1EwgeGT01h1a6layHvw/viewform"
-  status = 302
-
-[[redirects]]
-  from = "/formulario-contato.html"
-  to = "https://docs.google.com/forms/d/e/1FAIpQLSejf0hRLfickeKBTQS5-o4-8kVg8CV1EwgeGT01h1a6layHvw/viewform"
-  status = 302
-
-[[redirects]]
-  from = "/quero-receber-noticias"
-  to = "https://docs.google.com/forms/d/e/1FAIpQLSf-HQI5QqLuhVi1OEmko58pOHKWZ8y-31ii9aN287TeljL9xA/viewform"
-  status = 302
-
 # Mentores: o primeiro abre o formulário de voluntários com "Educação e mentoria" já marcada.
 [[redirects]]
   from = "/quero-ser-mentor"
-  to = "https://docs.google.com/forms/d/e/1FAIpQLSddMog-vvNsRriEjFwo_o5AgTEs69Lp9iYvwKUbKlUJzxzc1Q/viewform?usp=pp_url&entry.1265973960=Educa%C3%A7%C3%A3o+e+mentoria"
+  to = "/formulario-voluntario?areas=Educa%C3%A7%C3%A3o+e+mentoria"
   status = 302
 
 [[redirects]]
